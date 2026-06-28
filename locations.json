@@ -1,0 +1,108 @@
+[
+  {
+    "id": "shake-shack-new-haven",
+    "name": "Shake Shack New Haven",
+    "type": "Restaurant",
+    "lat": 41.306919601970385,
+    "lng": -72.92844200381774
+  },
+  {
+    "id": "sherekaan-indian-street-food",
+    "name": "Sherekaan Indian Street Food",
+    "type": "Restaurant",
+    "lat": 41.31214538020461,
+    "lng": -72.9306244686732
+  },
+  {
+    "id": "yale-art-gallery",
+    "name": "Yale University Art Gallery",
+    "type": "Museum",
+    "lat": 41.30853639572124, 
+    "lng": -72.93106422059883
+  },
+  {
+    "id": "bora-bora-smoothie-cafe-new-haven",
+    "name": "Bora Bora Smoothie Cafe - New Haven",
+    "type": "Restaurant",
+    "lat": 41.305699228350996, 
+    "lng": -72.92599728063867
+  },
+  {
+    "id": "yale-university-science-hill",
+    "name": "Yale University Science Hill",
+    "type": "Museum",
+    "lat": 41.31800545967908, 
+    "lng": -72.9220965404362
+  },
+  {
+    "id": "brueggers-bagels",
+    "name": "Bruegger's Bagels",
+    "type": "Restaurant",
+    "lat": 41.31081503058894, 
+    "lng": -72.92243797952449
+  },
+  {
+    "id": "payne-whitney-gymnasium",
+    "name": "Payne Whitney Gymnasium",
+    "type": "Entertainment",
+    "lat": 41.31363837418293, 
+    "lng": -72.93074572280189
+  },
+  {
+    "id": "yale-university-law-school",
+    "name": "Yale University Law School",
+    "type": "Education",
+    "lat": 41.311967973012756, 
+    "lng": -72.92810460667165 
+  },
+  {
+    "id": "arhur-k-watson-hall",
+    "name": "Arthur K. Watson Hall",
+    "type": "lecture",
+    "lat": 41.313111424784026,
+    "lng": -72.92489220140173
+  },
+  {
+    "id": "becton-engineering-and-applied-science-center",
+    "name": "Becton Engineering and Applied Science Center",
+    "type": "lecture",
+    "lat": 41.31257659266862,
+    "lng": -72.92514307280942
+  },
+  {
+    "id": "benjamin-franklin-college",
+    "name": "Benjamin Franklin College",
+    "type": "dorm",
+    "lat": 41.31521442699451,
+    "lng": -72.92493750233801
+  },
+  {
+    "id": "pauli-murray-college",
+    "name": "Pauli Murray College",
+    "type": "dorm",
+    "lat": 41.315510213023046,
+    "lng": -72.92480345415466
+  },
+  {
+    "id": "dunham-laboratory",
+    "name": "Dunham Laboratory",
+    "type": "laboratory",
+    "lat": 41.31237814892496,
+    "lng": -72.92448884363722
+  },
+  {
+    "id": "kroon-hall",
+    "name": "Kroon Hall",
+    "type": "lecture",
+    "lat": 41.31688856860461,
+    "lng": -72.92338568974597
+  },
+  {
+    "id": "kline-tower",
+    "name": "Kline Biology Tower",
+    "type": "lecture",
+    "lat": 41.31750903950541,
+    "lng": -72.92259175591985
+  }
+]
+
